@@ -2,4 +2,4 @@
 
 Welcome to the Operation Predator repo!
 
-Check out our bug bash rules here!
+Check out our [bug bash rules here](Bug-Bash)!
